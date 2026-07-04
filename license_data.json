@@ -1,0 +1,11 @@
+{
+  "keys": {
+    "S9-DO3T-8QPI": {
+      "customer": "For Office",
+      "expiry": "2026-10-03",
+      "disabled": false,
+      "max_machines": 1,
+      "machines": []
+    }
+  }
+}
