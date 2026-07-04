@@ -5,7 +5,9 @@
       "expiry": "2026-10-03",
       "disabled": false,
       "max_machines": 1,
-      "machines": []
+      "machines": [
+        "a44468003907dd15"
+      ]
     }
   }
 }
